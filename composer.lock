@@ -367,23 +367,26 @@
         },
         {
             "name": "edsdk/flmngr-server-php",
-            "version": "1.5.9",
+            "version": "1.7.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/edsdk/flmngr-server-php.git",
-                "reference": "9bd4f9df6448b6ccd3f8203f56a4087458da93e2"
+                "reference": "3552f5f8c2406f50bfd9b7049ff896f689066c4b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/edsdk/flmngr-server-php/zipball/9bd4f9df6448b6ccd3f8203f56a4087458da93e2",
-                "reference": "9bd4f9df6448b6ccd3f8203f56a4087458da93e2",
+                "url": "https://api.github.com/repos/edsdk/flmngr-server-php/zipball/3552f5f8c2406f50bfd9b7049ff896f689066c4b",
+                "reference": "3552f5f8c2406f50bfd9b7049ff896f689066c4b",
                 "shasum": ""
             },
             "require": {
-                "ext-curl": "*",
+                "enshrined/svg-sanitize": "^1.1.1",
                 "ext-exif": "*",
                 "ext-gd": "*",
                 "ext-json": "*"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^9.6 || ^10 || ^11"
             },
             "type": "library",
             "autoload": {
@@ -393,12 +396,12 @@
             },
             "notification-url": "https://packagist.org/downloads/",
             "license": [
-                "proprietary"
+                "GPL-3.0-or-later"
             ],
             "authors": [
                 {
-                    "name": "EdSDK / N1ED / Flmngr team",
-                    "email": "support@n1ed.zendesk.com"
+                    "name": "EdSDK team (the authors of N1ED and Flmngr)",
+                    "email": "support@helpdesk.edsdk.com"
                 }
             ],
             "description": "Flmngr file manager PHP backend",
@@ -414,9 +417,9 @@
             ],
             "support": {
                 "issues": "https://github.com/edsdk/flmngr-server-php/issues",
-                "source": "https://github.com/edsdk/flmngr-server-php/tree/1.5.9"
+                "source": "https://github.com/edsdk/flmngr-server-php/tree/1.7.1"
             },
-            "time": "2023-06-07T13:42:22+00:00"
+            "time": "2026-12-28T18:36:49+00:00"
         },
         {
             "name": "egulias/email-validator",
@@ -484,6 +487,51 @@
                 }
             ],
             "time": "2023-01-14T14:17:03+00:00"
+        },
+        {
+            "name": "enshrined/svg-sanitize",
+            "version": "1.1.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/darylldoyle/svg-sanitizer.git",
+                "reference": "1976ff93c8d8a234cdd3ff99626bd43ecf11bf49"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/darylldoyle/svg-sanitizer/zipball/1976ff93c8d8a234cdd3ff99626bd43ecf11bf49",
+                "reference": "1976ff93c8d8a234cdd3ff99626bd43ecf11bf49",
+                "shasum": ""
+            },
+            "require": {
+                "ext-dom": "*",
+                "ext-libxml": "*",
+                "php": "^7.1 || ^8.0"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^6.5 || ^8.5"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "enshrined\\svgSanitize\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Daryll Doyle",
+                    "email": "daryll@enshrined.co.uk"
+                }
+            ],
+            "description": "An SVG sanitizer for PHP",
+            "support": {
+                "issues": "https://github.com/darylldoyle/svg-sanitizer/issues",
+                "source": "https://github.com/darylldoyle/svg-sanitizer/tree/1.1.1"
+            },
+            "time": "2026-10-20T09:45:10+00:00"
         },
         {
             "name": "fruitcake/php-cors",
@@ -7988,12 +8036,12 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
         "php": "^8.1"
     },
-    "platform-dev": [],
-    "plugin-api-version": "2.3.0"
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
 }

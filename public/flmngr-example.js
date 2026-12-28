@@ -4,9 +4,8 @@ import Flmngr from "https://cdn.skypack.dev/flmngr";
 
 Flmngr.load(
     {
-        apiKey: "FLMN24RR1234123412341234",
-        urlFileManager: '/flmngr',
-        urlFiles: '/files'
+        // put your API key here: its Dashboard says where the files are (File manager → Storage)
+        apiKey: "FLMN24RR1234123412341234"
     },
     {
         onFlmngrLoaded: () => {
